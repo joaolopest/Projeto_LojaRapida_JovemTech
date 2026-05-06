@@ -3,7 +3,7 @@ BEGIN;
 -- ============================================================
 -- 1. status_pedido (7 registros)
 -- ============================================================
-INSERT INTO status_pedido (id_status_pedido, nome, descricao, ordem_fluxo, ativo) VALUES
+INSERT INTO status_pedido (id_status_pedido, situacao, descricao, ordem_fluxo, ativo) VALUES
 (1, 'aguardando pagamento', 'Pedido aguardando confirmação de pagamento', 1, TRUE),
 (2, 'pago', 'Pagamento confirmado, aguardando separação', 2, TRUE),
 (3, 'em separacao', 'Pedido em separação no centro de distribuição', 3, TRUE),
