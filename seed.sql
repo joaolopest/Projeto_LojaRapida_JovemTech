@@ -12,7 +12,7 @@ INSERT INTO status_pedido (id_status_pedido, situacao, descricao, ordem_fluxo, a
 (6, 'cancelado', 'Pedido cancelado pelo cliente ou sistema', 6, TRUE),
 (7, 'devolvido', 'Pedido devolvido após entrega', 7, TRUE)
 ON CONFLICT (id_status_pedido) DO UPDATE SET
-    nome = EXCLUDED.nome,
+    situacao = EXCLUDED.situacao,
     descricao = EXCLUDED.descricao,
     ordem_fluxo = EXCLUDED.ordem_fluxo,
     ativo = EXCLUDED.ativo;
