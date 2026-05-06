@@ -161,3 +161,8 @@ CREATE TABLE IF NOT EXISTS status_pedido (
     FOREIGN KEY (id_expedicao) REFERENCES entrega_expedicao(id_entrega),
     FOREIGN KEY (id_pedido) REFERENCES pedidos(id_pedido)
 );
+
+
+
+ALTER TABLE cupons
+ADD COLUMN descricao VARCHAR (100) NOT NULL DEFAULT ('Sem descrição')
